@@ -10,6 +10,7 @@ interface OverlayProps {
 const projects = [
   { title: "Task Management Pro", desc: "A responsive task management application using HTML, CSS, and JavaScript. Implemented modular OOP architecture for scalability.", link: "https://github.com/Vansh1812/gdg-project" },
   { title: "ResearchGPT", desc: "AI-inspired research assistant interface with real-time search simulation and structured report outputs.", link: "https://github.com/Vansh1812/hackathon-1" },
+   { title: "Resume-Analyzer", desc:" A full Web application uisng aws services like s3, lambda ,IAM and so on and jwt authentication embedded into it ",link:"https://github.com/Vansh1812/resume-analyzer.git"}
 ];
 
 export const ProjectsOverlay: React.FC<OverlayProps> = ({ isOpen, onClose }) => (

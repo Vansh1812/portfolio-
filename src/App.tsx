@@ -1,10 +1,11 @@
-import { useState, Suspense, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import MatrixRain from './components/MatrixRain';
 import CursorGlow from './components/CursorGlow';
 import Hero from './components/Hero';
 import Header from './components/Header';
 import FloatingNav from './components/FloatingNav';
 import { ProjectsOverlay, ContactOverlay } from './components/Overlays';
+// import CertificatesSection from './components/Certificates';
 
 export default function App() {
   const [isProjectsOpen, setIsProjectsOpen] = useState(false);
@@ -16,18 +17,19 @@ export default function App() {
     const handleKeyDown = (e: KeyboardEvent) => {
       // Only capture single characters to build command buffer
       if (e?.key && e.key.length === 1) {
-        const currentBuffer = typedBuffer || '';
-        const newBuffer = (currentBuffer + e.key).toLowerCase();
-        setTypedBuffer(newBuffer);
+        setTypedBuffer((prev) => {
+          const currentBuffer = prev || '';
+          const newBuffer = (currentBuffer + e.key).toLowerCase();
 
-        if (newBuffer.endsWith('resume')) {
-          window.open('/resume/resume.pdf', '_blank');
-          setTypedBuffer('');
-          return;
-        }
+          if (newBuffer.endsWith('resume')) {
+            window.open('/resume/resume.pdf', '_blank');
+            return '';
+          }
 
-        // Prevent buffer from growing infinitely, keep relevant tail
-        if (newBuffer && newBuffer.length > 30) setTypedBuffer(newBuffer.slice(-15));
+          // Prevent buffer from growing infinitely, keep relevant tail
+          if (newBuffer && newBuffer.length > 30) return newBuffer.slice(-15);
+          return newBuffer;
+        });
       } else if (e?.key === 'Escape') {
         setIsProjectsOpen(false);
         setIsContactOpen(false);

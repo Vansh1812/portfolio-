@@ -155,7 +155,7 @@ portfolio/│── index.html│── style.css│── script.js│── re
 
 🚀 Getting Started
 1. Clone the repository
-git clone https://github.com/yourusername/portfolio.git
+git clone https://github.com/Vansh1812/portfolio.git
 2. Open in browser
 cd portfolioopen index.html
 
@@ -195,13 +195,13 @@ Improve animations with WebGL
 Feel free to connect:
 
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/Vansh1812
 
 
-LinkedIn: https://linkedin.com/in/yourprofile
+LinkedIn: https://www.linkedin.com/in/vansh-saxena-a75026362/
 
 
-Email: your@email.com
+Email: vansh18saxena@gmail.com
 
 
 
@@ -213,15 +213,4 @@ This project is open-source and free to use.
 
 🔥 Final Note
 This portfolio is built to stand out — combining design, interaction, and personality into a single experience.
-
-If you want, I can:
-
-
-Make this ATS-focused (for recruiters)
-
-
-Add badges + shields (stars, forks, tech icons)
-
-
-Or write a killer GitHub bio to match this portfolio
 
