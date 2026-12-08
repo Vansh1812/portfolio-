@@ -8,10 +8,31 @@ interface OverlayProps {
 }
 
 const projects = [
-  { title: "Task Management Pro", desc: "A responsive task management application using HTML, CSS, and JavaScript. Implemented modular OOP architecture for scalability.", link: "https://github.com/Vansh1812/gdg-project" },
-  { title: "ResearchGPT", desc: "AI-inspired research assistant interface with real-time search simulation and structured report outputs.", link: "https://github.com/Vansh1812/hackathon-1" },
-  { title: "Resume-Analyzer", desc:" A full Web application uisng aws services like s3, lambda ,IAM and so on and jwt authentication embedded into it ",link:"https://github.com/Vansh1812/resume-analyzer.git"},
-  {title:"Vault-Secure cloud Document Management System", desc:"A secure cloud document management systemn with aws service like s3 and IAM and used node.js and rest api in backend and jwt for autheniction and its been deployed on docker and dockerhub as well", link:"https://github.com/Vansh1812/secure-cloud-document-.git"}
+  {
+    title: "Task Management Pro",
+    desc: "A responsive task management application using HTML, CSS, and JavaScript. Implemented modular OOP architecture for scalability.",
+    link: "https://github.com/Vansh1812/gdg-project"
+  },
+  {
+    title: "ResearchGPT",
+    desc: "AI-inspired research assistant interface with real-time search simulation and structured report outputs.",
+    link: "https://github.com/Vansh1812/hackathon-1"
+  },
+  {
+    title: "Resume Analyzer",
+    desc: "A full-stack resume analysis application using React, Node.js, Express, Amazon S3, Lambda, IAM, and PostgreSQL, with JWT authentication and a serverless document-processing pipeline.",
+    link: "https://github.com/Vansh1812/resume-analyzer.git"
+  },
+  {
+    title: "Vault-Secure Cloud Document Management System",
+    desc: "A secure cloud document management system built with Node.js, REST APIs, AWS S3, IAM, and JWT authentication. Containerized using Docker and published to Docker Hub.",
+    link: "https://github.com/Vansh1812/secure-cloud-document-.git"
+  },
+  {
+    title: "Enterprise Kubernetes & DevSecOps Platform",
+    desc: "An enterprise-oriented DevSecOps platform using Node.js, Docker, Kubernetes, Terraform, AWS EKS, ECR, and GitHub Actions. Implements automated CI/CD, container and infrastructure security scanning using Trivy and Gitleaks, Kubernetes deployment, and observability with Prometheus and Grafana.",
+    link: "https://github.com/Vansh1812/kubernetes-enterprise-application-"
+  }
 ];
 
 export const ProjectsOverlay: React.FC<OverlayProps> = ({ isOpen, onClose }) => (
